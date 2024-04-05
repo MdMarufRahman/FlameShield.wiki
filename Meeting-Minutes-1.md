@@ -2,6 +2,6 @@
 
 **Attendees:** MD Maruf Rahman(MR), Sabiha Sofder(SS), Shafin Ahmed(SA), Rapa(R)
 
-**Start Time:** 
+**Start Time:** 3:30 pm
 
 **End Time:** 
