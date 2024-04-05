@@ -4,4 +4,4 @@
 
 **Start Time:** 3:30 pm
 
-**End Time:** 
+**End Time:** 4:30 pm
