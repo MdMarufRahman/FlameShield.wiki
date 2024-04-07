@@ -8,5 +8,5 @@
 
 # Decisions
 
-* Django is selected as a framework.
+* JavaScript and Django is selected as a framework.
 * Programming Language Python is selected for our project.
