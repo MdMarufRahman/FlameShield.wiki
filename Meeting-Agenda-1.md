@@ -1,4 +1,4 @@
-**Date/Location:** 28-March-2024,Discord
+**Date/Location:** 28-March-2024
 
 **Information Updates/Reminders:**
 
