@@ -4,12 +4,12 @@
 
 ###  Variables:  
 
-Variable name should in lower case. For multiple word variable the should in **lower_case_with_underscore**.
+In Variable name the first letter of the word should in **Lower case** and second letter of the word will be in **Upper Case**.
 
 **Example:** 
 
 ```python
-user_name = "John" 
+userName = "John" 
 ```
 
 ### Constants:
@@ -24,23 +24,23 @@ MAX_SIZE = 100
 
 ### Functions:
 
-Function names should in **lower_case_with_underscore**
+In Function name the first letter of the word should in **Lower case** and second letter of the word will be in **Upper Case**..
 
 **Example:** 
 
 ```python 
-def calculate_area(length,width):
+def calculateArea(length,width):
     return length * width
 ```
 
 ### Classes:
 
-Use **PascalCase** for class names.
+Use **CamelCasing** for class names.
 
 **Example:**
 
 ```python
-class MyClass:
+class myClass:
     x=10
 ```
 
