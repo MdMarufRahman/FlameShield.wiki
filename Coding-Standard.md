@@ -4,9 +4,7 @@
 
 ###  Variables:  
 
-Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”.
-
-
+Variable name should in lower case. For multiple word variable the should in **lower_case_with_underscore**.
 
 **Example:** 
 
@@ -16,7 +14,7 @@ user_name = "John"
 
 ### Constants:
 
-Use ALL_CAPS with underscore for constants
+Use **ALL_CAPS** with underscore for constants
 
 **Example:** 
 
@@ -26,7 +24,7 @@ MAX_SIZE = 100
 
 ### Functions:
 
-Function names should in “lower_case_with_underscores”
+Function names should in **lower_case_with_underscore**
 
 **Example:** 
 
@@ -37,7 +35,7 @@ def calculate_area(length,width):
 
 ### Classes:
 
-Use PascalCase for class names.
+Use **PascalCase** for class names.
 
 **Example:**
 
