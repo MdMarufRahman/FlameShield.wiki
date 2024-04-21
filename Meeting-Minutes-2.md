@@ -8,17 +8,17 @@
 
 # Decisions
 
-* python Camel Casing standard format for coding will be used as Coding standard for the project.
+* python Camel Casing format for coding will be used as Coding standard for the project.
 
 * Documentation tool “Sphinx” is selected for the project.
 
 # Actions
 
-* Complete Use case diagram.
+* Completed Use case diagram.
 
-* Complete Extended Use case.
+* Completed Extended Use case.
 
-* Complete UI draft for each function.
+* Completed UI draft.
 
 * Completed Class Diagram
 
