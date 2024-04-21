@@ -8,7 +8,7 @@
 
 # Decisions
 
-* python standard format for coding will be used as Coding standard for the project.
+* python Camel Casing standard format for coding will be used as Coding standard for the project.
 
 * Documentation tool “Sphinx” is selected for the project.
 
