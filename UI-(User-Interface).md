@@ -7,6 +7,11 @@
 
 ![Screenshot_21-4-2024_14741_](https://github.com/MdMarufRahman/FlameShield/assets/165766519/f68be02a-055e-43cf-820e-df8b06f98013)
 
+### Registration:
+
+![IMG_9101](https://github.com/MdMarufRahman/FlameShield/assets/165766519/7b944e1a-4b14-40dc-9ef6-f40ec81f896a)
+
+
 ### Dashboard:
 
 ![Screenshot_21-4-2024_141633_](https://github.com/MdMarufRahman/FlameShield/assets/165766519/c3b55190-00ea-4af1-b32e-87f3a3188e9f)
