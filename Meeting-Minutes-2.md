@@ -456,10 +456,10 @@ Action | Allocated   team members | Deadline
 Class Diagram | MR, SA | 21/4/2024
 Use case diagram | SA | 21/4/2024
 Extended Use Case Diagram | MR, SS,SA,R | 21/4/2024
-Create a UI draft of “Login/SignUp” Use case | SA | 21/4/2024
-Create a UI draft of “FrontPage” Use case | SA | 21/4/2024
-Create a UI draft of “Dashboard” Use case | R | 21/4/2024
-Create a UI draft of “HomePage” Use case | R | 21/4/2024
+Create a UI draft of “Login/SignUp”  | SA | 21/4/2024
+Create a UI draft of “FrontPage”  | SA | 21/4/2024
+Create a UI draft of “Dashboard”  | R | 21/4/2024
+Create a UI draft of “HomePage”  | R | 21/4/2024
 
 
 
