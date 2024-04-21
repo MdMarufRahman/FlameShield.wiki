@@ -460,6 +460,7 @@ Create a UI draft of “Login/SignUp”  | R | 21/4/2024
 Create a UI draft of “FrontPage”  | R | 21/4/2024
 Create a UI draft of “Dashboard”  | R | 21/4/2024
 Create a UI draft of “HomePage”  | R | 21/4/2024
+Create a UI draft of “Registration”  | R | 21/4/2024
 Create a UI draft of “About Us”  | SS | 21/4/2024
 Create a UI draft of “Contact Us”  | SS | 21/4/2024
 Create a UI draft of “Fire Report Form”  | SS | 21/4/2024
