@@ -1,5 +1,5 @@
 # Meeting Agenda
-**Date/Location: 18-May-2024, Discord**
+**Date/Location: 18-May-2024, Google Meet**
 
 # Information Updates/Reminders
 
