@@ -449,7 +449,6 @@ Code For “Notification” Function | R | 24/05/2024
 Code For “Fire Safety Tips and Resourses” Function | R | 24/05/2024
 Code For “Certified Building” Function | SS | 24/05/2024
 Code For “Report” Function | SS | 24/05/2024
-Code For “Face Recognation” Function | SA | 24/05/2024
 Code For “Available Team Assignation” Function | SA | 24/05/2024
 Code For “Dashboard(Switching mode in accordance with the   environment)” Function | MR | 24/05/2024
 Code For “Search Functionality” Function | MR | 24/05/2024
