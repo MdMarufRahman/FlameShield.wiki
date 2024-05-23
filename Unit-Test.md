@@ -110,53 +110,8 @@ if __name__ == '__main__':
 
 ### Testing these methods:
 
-```python
-def add(x, y):
-    return x + y
+# ScreenShot:
 
 
-def subtract(x, y):
-    return x - y
-
-
-def multiply(x, y):
-    return x * y
-
-
-def divide(x, y):
-    if y == 0:
-        raise ValueError('Can not divide by zero!')
-    return x / y
-```
-
-### Test Class
-
-```python
-import unittest
-import calc
-
-
-class TestCalc(unittest.TestCase):
-
-    def test_add(self):
-        self.assertEqual(calc.add(10, 20), 30)
-        self.assertEqual(calc.add(-5, 15), 10)
-
-    def test_subtract(self):
-        self.assertEqual(calc.subtract(50, 30), 20)
-        self.assertEqual(calc.subtract(5, 15), -10)
-
-    def test_multiply(self):
-        self.assertEqual(calc.multiply(10, 20), 200)
-        self.assertEqual(calc.multiply(3, -9), -27)
-
-    def test_divide(self):
-        self.assertEqual(calc.divide(50, 10), 5)
-        self.assertEqual(calc.divide(28, 4), 7)
-
-
-if __name__ == '__main__':
-    unittest.main()
-```
 
 
