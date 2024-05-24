@@ -449,7 +449,8 @@ Code For “Notification” Function | R | 24/05/2024
 Code For “Fire Safety Tips and Resourses” Function | R | 24/05/2024
 Code For “Certified Building” Function | SS | 24/05/2024
 Code For “Report” Function | SS | 24/05/2024
-Code For “GPS Tracker” Function | SS,SA | 24/05/2024
+Code For “Certificate showing and delete option   in the  Admin Dashboard” Function | SS | 24/05/2024
+Code For “GPS Tracker” Function | SA,SS | 24/05/2024
 Code For “Available Team Assignation” Function | SA | 24/05/2024
 Code For “Resolve Button” Function | SA | 24/05/2024
 Code For “Dashboard(Switching mode in accordance with the   environment)” Function | MR | 24/05/2024
